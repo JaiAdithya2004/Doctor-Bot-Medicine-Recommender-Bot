@@ -2,9 +2,6 @@
 
 An intelligent medical chatbot that assists users with medical questions and information using AI-powered responses from medical documents and web search integration.
 
-![Python](https://img.shields.io/badge/python-3.8+-blue.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
-![Status](https://img.shields.io/badge/status-active-success.svg)
 
 ## ✨ Features
 
